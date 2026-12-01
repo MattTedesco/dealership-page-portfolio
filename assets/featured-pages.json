@@ -1,0 +1,50 @@
+[
+  {
+    "path": "lease-and-finance/mercedes-benz-gla-lease-and-finance-offers.html",
+    "title": "Luxury offer page",
+    "note": "A long-form offer experience with trim cards, disclosures, responsive sections, and interaction patterns.",
+    "screenshot": "screenshots/01-mercedes-benz-gla-lease-and-finance-offers.png"
+  },
+  {
+    "path": "model-research/2026-honda-accord-hybrid-models.html",
+    "title": "Hybrid model research",
+    "note": "Four-trim comparisons, feature lists, specifications, and model-level shopping paths.",
+    "screenshot": "screenshots/02-2026-honda-accord-hybrid-models.png"
+  },
+  {
+    "path": "maintenance-schedules/ford-bronco-maintenance-schedule.html",
+    "title": "Maintenance reference",
+    "note": "Interval tables, severe-use guidance, and FAQ content in an organized service reference.",
+    "screenshot": "screenshots/03-ford-bronco-maintenance-schedule.png"
+  },
+  {
+    "path": "service/cooling-system.html",
+    "title": "Service education",
+    "note": "Symptom explanations, repair context, appointment paths, and service-area structured data.",
+    "screenshot": "screenshots/04-cooling-system.png"
+  },
+  {
+    "path": "local-landing-pages/volkswagen-dealer-city-page.html",
+    "title": "Local discovery page",
+    "note": "A fictional city landing page with business details, shopping paths, and local intent copy.",
+    "screenshot": "screenshots/05-volkswagen-dealer-city-page.png"
+  },
+  {
+    "path": "used-and-certified/certified-pre-owned-cdjr.html",
+    "title": "Certified vehicle shopping",
+    "note": "A certification explainer that connects buyer questions to model and inventory sections.",
+    "screenshot": "screenshots/06-certified-pre-owned-cdjr.png"
+  },
+  {
+    "path": "blog-and-guides/preguntas-frecuentes-precios-transparentes.html",
+    "title": "Spanish-language buyer FAQ",
+    "note": "A Spanish editorial page with pricing questions, disclosure explanations, and FAQ markup.",
+    "screenshot": "screenshots/07-preguntas-frecuentes-precios-transparentes.png"
+  },
+  {
+    "path": "specials-and-commercial/new-ford-specials.html",
+    "title": "Multi-model specials",
+    "note": "A reusable specials layout with an offer catalog and multiple model entry points.",
+    "screenshot": "screenshots/08-new-ford-specials.png"
+  }
+]

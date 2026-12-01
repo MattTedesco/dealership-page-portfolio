@@ -1,0 +1,18 @@
+{
+  "models": {
+    "ford-maverick": {
+      "lease": {
+        "payment": "$399",
+        "term": "36"
+      },
+      "apr": {
+        "rate": "4.9%",
+        "term": "60"
+      },
+      "disclaimer_key": "fictional"
+    }
+  },
+  "disclaimers": {
+    "fictional": "FICTIONAL PORTFOLIO DATA. These numbers demonstrate a JSON-driven offer component and are not an advertised offer."
+  }
+}

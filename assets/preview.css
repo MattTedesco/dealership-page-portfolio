@@ -1,0 +1,64 @@
+/* Companion styles for the standalone portfolio. Original CMS-only dependencies are omitted. */
+:where(html){scroll-behavior:smooth}
+:where(body){margin:0;font-family:Arial,Helvetica,sans-serif;line-height:1.6;color:#243342;background:#f5f7f8}
+:where(img){max-width:100%;height:auto}
+:where(table){max-width:100%;border-collapse:collapse}
+:where(th,td){padding:12px;border:1px solid #d6dfe4;text-align:left}
+:where(a){color:#13558c}
+:where(h1,h2,h3,p,ul){margin-top:0}
+:where(h1,h2,h3){line-height:1.2}
+:where(.container){max-width:1140px;margin:auto;padding:24px}
+:where(.row){display:flex;flex-wrap:wrap;gap:28px;margin:30px auto}
+:where(.col-md-6){flex:1 1 360px}
+.portfolio-preview-bar{display:flex!important;position:relative!important;z-index:9999;justify-content:space-between;align-items:center;gap:20px;padding:14px 24px!important;background:#edf4f2!important;color:#183d3c!important;border-bottom:1px solid #c7dcd6;font:12px/1.5 Arial,Helvetica,sans-serif!important;letter-spacing:.03em}
+.portfolio-preview-bar a{color:#174c4b!important;white-space:nowrap;font-weight:700;text-decoration:none}
+.portfolio-preview-bar span{font-size:11px;text-align:right}
+.portfolio-preview-message{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);width:min(580px,calc(100% - 32px));padding:18px 22px;box-sizing:border-box;border-radius:10px;background:#163b3a;color:#fff;z-index:10000;box-shadow:0 10px 40px #0003;font:15px/1.5 Arial,sans-serif}
+.demo-honda{font-family:Arial,Helvetica,sans-serif;color:#202b38;background:white;line-height:1.65}
+.demo-honda-wrap{max-width:1180px;margin:auto;padding:0 28px}
+.demo-honda section{padding:46px 0}
+.demo-honda .demo-honda-rhero,.demo-honda .demo-honda-hero{padding:0;position:relative;background:#071b29;color:#fff}
+.demo-honda-rhero>img,.demo-honda-hero>img{width:100%;height:390px;object-fit:cover;display:block}
+.demo-honda-rhero-strip,.demo-honda-hero-strip{background:#071b29;padding:32px 0}
+.demo-honda h1{font-size:clamp(28px,4vw,44px);margin-bottom:12px;color:#fff}
+.demo-honda h2{font-size:28px;margin-bottom:24px}
+.demo-honda-kicker{color:#c8d5df;font-size:15px;margin-bottom:24px}
+.demo-honda-rule{padding-bottom:16px;border-bottom:3px solid #bb182b}
+.demo-honda-trim-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:30px 0}
+.demo-honda-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.demo-honda-card{border:1px solid #dfe5ea;border-radius:8px;overflow:hidden;padding:20px;background:#fff;display:flex;flex-direction:column;gap:10px}
+.demo-honda-card>img{width:calc(100% + 40px);max-width:none;margin:-20px -20px 10px;height:170px;object-fit:cover}
+.demo-honda-card h3{font-size:22px;margin:8px 0}
+.demo-honda-card ul{padding-left:20px;font-size:14px}
+.demo-honda-tag,.demo-honda-sub{font-size:13px;color:#536370}
+.demo-honda-msrp strong{font-size:25px}.demo-honda-msrp span{display:block;font-size:12px;color:#536370}
+.demo-honda-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.demo-honda-btn{display:inline-block;padding:11px 16px;background:#ba182b;border:1px solid #ba182b;border-radius:4px;color:#fff;text-decoration:none;font-size:14px;font-weight:700}
+.demo-honda-btn-light{background:#fff;color:#ba182b;border-color:#fff}.demo-honda-btn-ghost{background:transparent;color:inherit;border-color:currentColor}
+.demo-honda-table-wrap{overflow-x:auto}.demo-honda table{width:100%;font-size:14px;margin:24px 0}
+.demo-honda th{background:#eff3f7}.demo-honda table caption{font-weight:bold;text-align:left;padding:12px 0}
+.demo-honda [class*="two"],.demo-honda [class*="grid"]{gap:24px}
+.demo-honda-programs,.demo-honda-about,.demo-honda-specs,.demo-honda-faq{background:#f4f6f8}
+.demo-honda details{background:#fff;padding:17px 22px;border:1px solid #dfe5ea;margin-bottom:12px;border-radius:5px}
+.demo-honda summary{cursor:pointer;font-weight:bold}.demo-honda details p{margin-top:14px}
+.demo-honda-foot{max-width:1180px;margin:30px auto;color:#64727e;font-size:12px;padding:0 28px}
+.demo-honda-lead{font-size:18px;max-width:1050px}
+.research-experience,.offer-experience{--accent:#245988;background:#f3f5f7;color:#203044;font:16px/1.6 Arial,Helvetica,sans-serif}
+.frame{width:min(1200px,calc(100% - 48px));margin:auto}
+.review-strip{background:#152c3b;color:#fff;padding:10px 0;font-size:11px;letter-spacing:.08em}
+.review-strip .frame{display:flex;justify-content:space-between;gap:18px}.review-strip a{color:#fff}.strip-links{display:flex;gap:14px}
+.dealer-brandbar{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:26px 0}
+.wordmark{font-size:25px;text-decoration:none;font-weight:800;color:#1c344b}.wordmark span{display:block;font-size:12px;letter-spacing:.24em}
+.brand-logos{display:none}.nav-toggle{display:none}.main-nav{display:flex;gap:18px;align-items:center;font-size:13px}.main-nav>a{white-space:nowrap}.dealer-menu{position:relative}.dealer-menu summary{cursor:pointer}.dealer-menu>ul{position:absolute;background:white;box-shadow:0 8px 30px #1233;z-index:10;padding:20px;min-width:220px;list-style:none}.dealer-menu a{display:block;padding:6px 0}
+.breadcrumb{font-size:12px;padding:18px 0;display:flex;gap:10px}.research-hero,.used-city-hero{max-width:1200px;margin:0 auto 36px;background:#132b3c;color:white;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border-radius:12px}.research-hero>div,.used-city-hero>div{padding:40px}.research-hero img,.used-city-hero img{width:100%;height:100%;object-fit:cover;min-height:340px}
+.research-hero h1,.used-city-hero h1{font-size:clamp(32px,4vw,52px);line-height:1.08}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:11px;font-weight:700;color:#6d97b1}.research-hero .eyebrow,.used-city-hero .eyebrow{color:#a8cfdf}
+.research-section,.research-sources,.research-next,.sales-inquiry{max-width:1200px;margin:36px auto;padding:32px;background:#fff;border:1px solid #dde5eb;border-radius:10px}
+.research-section h2{font-size:30px}.research-section-intro{max-width:840px;color:#536679}
+.research-stat-grid,.research-trim-grid,.research-feature-grid,.research-gallery,.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.research-stat,.research-stat-grid>div,.research-trim-card,.research-feature-grid>article,.info-card{padding:22px;background:#f4f7f9;border:1px solid #e0e7ec;border-radius:6px}
+.research-stat strong{font-size:26px;display:block}.research-feature-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}.research-feature-tabs button,.research-more-trims button{padding:12px;border:1px solid #b7c9d6;background:#f5f8fb;color:#274a67;border-radius:4px;cursor:pointer}.research-feature-tabs button[aria-selected="true"]{background:#244f70;color:white}.feature-mark{color:#21624e}
+.research-feature-panel h3{margin-top:28px}.feature-qualifier{font-size:11px;color:#687a89}.research-gallery img{width:100%}.research-gallery figure{margin:0}.research-gallery figcaption,.small,.research-availability{font-size:12px;color:#64788a}
+.button-group{display:flex;flex-wrap:wrap;gap:10px}.button{display:inline-block;padding:12px 18px;background:#245988;color:#fff;text-decoration:none;border:1px solid #245988;border-radius:5px;font-size:14px;cursor:pointer}.button.secondary{color:#245988;background:white}.research-more-trims{margin-top:24px}.research-more-trims>div{display:flex;flex-wrap:wrap;gap:8px}
+.inquiry-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{display:flex;flex-direction:column;gap:7px;font-weight:700;font-size:13px}.field input,.field select,.field textarea{font:inherit;padding:12px;border:1px solid #bfcdda;border-radius:4px;background:#fff}.inquiry-wide{grid-column:1/-1}.inquiry-preview-note{padding:14px;background:#edf5f1;margin-top:20px}.inquiry-actions{display:flex;gap:18px;align-items:center}.inquiry-status{font-size:13px}.dealer-footer{padding:30px;background:#152c3b;color:white}.dealer-footer a{color:#fff}
+[hidden]{display:none!important}
+@media(max-width:800px){.portfolio-preview-bar{align-items:flex-start;padding:12px!important;gap:12px}.portfolio-preview-bar span{font-size:9px;max-width:210px}.demo-honda-trim-grid,.demo-honda-cols-4{grid-template-columns:1fr 1fr}.demo-honda-rhero>img,.demo-honda-hero>img{height:230px}.main-nav{display:none;flex-wrap:wrap}.main-nav.is-open{display:flex}.nav-toggle{display:block;width:40px;height:40px}.nav-toggle svg{width:24px;stroke:currentColor;fill:none}.dealer-brandbar{flex-wrap:wrap}.research-hero,.used-city-hero{grid-template-columns:1fr;border-radius:0}.research-hero>div,.used-city-hero>div{padding:28px}.research-hero img{height:240px;min-height:0}.research-stat-grid,.research-trim-grid,.research-feature-grid,.research-gallery,.info-grid{grid-template-columns:1fr}.research-section,.research-sources,.sales-inquiry{margin:20px 12px;padding:22px}.inquiry-grid{grid-template-columns:1fr}.frame{width:calc(100% - 30px)}}
+@media(max-width:520px){.demo-honda-trim-grid,.demo-honda-cols-4{grid-template-columns:1fr}.demo-honda-wrap{padding:0 18px}.demo-honda section{padding:28px 0}.demo-honda h2{font-size:24px}.demo-honda table{font-size:12px}.demo-honda th,.demo-honda td{padding:8px}.portfolio-preview-bar span{max-width:180px}.review-strip .strip-links{display:none}}
