@@ -4,7 +4,7 @@ I build automotive pages that connect search intent to useful shopping and servi
 
 ## Start here
 
-Run `python3 -m http.server 8000` from this repository, then open [the local gallery](http://localhost:8000/). The gallery links to every page and the source remains easy to inspect. Most examples also open directly from disk; the JSON-driven offer example needs the local server.
+[Open the portfolio gallery](https://MattTedesco.github.io/dealership-page-portfolio/), or run `python3 -m http.server 8000` from this repository and open [the local gallery](http://localhost:8000/). The gallery links to every page and the source remains easy to inspect. Most examples also open directly from disk; the JSON-driven offer example needs the local server.
 
 The examples originated as full documents or CMS fragments. Wrapper markup, locally bundled vehicle and service imagery, and companion styles were added for standalone previews. These previews show the structure and content patterns; they are not pixel-for-pixel captures of the original production sites.
 
