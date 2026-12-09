@@ -6,7 +6,7 @@ I build automotive pages that connect search intent to useful shopping and servi
 
 Run `python3 -m http.server 8000` from this repository, then open [the local gallery](http://localhost:8000/). The gallery links to every page and the source remains easy to inspect. Most examples also open directly from disk; the JSON-driven offer example needs the local server.
 
-The examples originated as full documents or CMS fragments. Wrapper markup, neutral local imagery, and companion styles were added for standalone previews. These previews show the structure and content patterns; they are not pixel-for-pixel captures of the original production sites.
+The examples originated as full documents or CMS fragments. Wrapper markup, locally bundled vehicle and service imagery, and companion styles were added for standalone previews. These previews show the structure and content patterns; they are not pixel-for-pixel captures of the original production sites.
 
 ## Featured examples
 
@@ -96,9 +96,9 @@ A reusable specials layout with an offer catalog and multiple model entry points
 
 ## Sanitization and scope
 
-Dealer and employer names, contact details, street addresses, exact geography, tracking hooks, asset buckets, and identifying CSS aliases were removed or replaced. All dealership destinations use reserved `.example` domains. Original client media is not included. The public collection does not map examples back to individual clients.
+Original dealer identities and contact destinations have been replaced. Dealerships use names such as Ford of My Town and Honda of My Town, the demonstration address 123 Main St, NY NY 10001, and service areas Manhattan, Brooklyn, Queens, The Bronx, and Staten Island. Tracking hooks, asset buckets, and identifying CSS aliases remain removed. All dealership destinations use reserved `.example` domains. Vehicle, trim, and service images are included as local files in assets/images/. The public collection does not map examples back to individual clients.
 
-Historical offer figures, vehicle specifications, maintenance advice, tax copy, and external reference links have not been revalidated for present-day use. They remain solely as archived content examples. Inventory widgets and CMS shortcodes do not have a live backend. The neutral images are intentional placeholders.
+Historical offer figures, vehicle specifications, maintenance advice, tax copy, and external reference links have not been revalidated for present-day use. They remain solely as archived content examples. Inventory widgets and CMS shortcodes do not have a live backend. The images are representative vehicle and service artwork from the page builds. Some imagery depicts a nearby model year; it illustrates the page design.
 
 This directory is a curated snapshot. Publishing it to a branch does not remove old commits, other branches, cached pages, or copies of an earlier archive.
 
