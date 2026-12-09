@@ -12,65 +12,65 @@ The examples originated as full documents or CMS fragments. Wrapper markup, loca
 
 ### Luxury offer page
 
-[Open HTML](lease-and-finance/mercedes-benz-gla-lease-and-finance-offers.html) · [Screenshot](screenshots/01-mercedes-benz-gla-lease-and-finance-offers.png)
+[Open HTML](lease-and-finance/mercedes-benz-gla-lease-and-finance-offers.html) · [Screenshot](screenshots/01-mercedes-benz-gla-lease-and-finance-offers.jpg)
 
-![Luxury offer page preview](screenshots/01-mercedes-benz-gla-lease-and-finance-offers.png)
+![Luxury offer page preview](screenshots/01-mercedes-benz-gla-lease-and-finance-offers.jpg)
 
 A long-form offer experience with trim cards, disclosures, responsive sections, and interaction patterns.
 
 ### Hybrid model research
 
-[Open HTML](model-research/2026-honda-accord-hybrid-models.html) · [Screenshot](screenshots/02-2026-honda-accord-hybrid-models.png)
+[Open HTML](model-research/2026-honda-accord-hybrid-models.html) · [Screenshot](screenshots/02-2026-honda-accord-hybrid-models.jpg)
 
-![Hybrid model research preview](screenshots/02-2026-honda-accord-hybrid-models.png)
+![Hybrid model research preview](screenshots/02-2026-honda-accord-hybrid-models.jpg)
 
 Four-trim comparisons, feature lists, specifications, and model-level shopping paths.
 
 ### Maintenance reference
 
-[Open HTML](maintenance-schedules/ford-bronco-maintenance-schedule.html) · [Screenshot](screenshots/03-ford-bronco-maintenance-schedule.png)
+[Open HTML](maintenance-schedules/ford-bronco-maintenance-schedule.html) · [Screenshot](screenshots/03-ford-bronco-maintenance-schedule.jpg)
 
-![Maintenance reference preview](screenshots/03-ford-bronco-maintenance-schedule.png)
+![Maintenance reference preview](screenshots/03-ford-bronco-maintenance-schedule.jpg)
 
 Interval tables, severe-use guidance, and FAQ content in an organized service reference.
 
 ### Service education
 
-[Open HTML](service/cooling-system.html) · [Screenshot](screenshots/04-cooling-system.png)
+[Open HTML](service/cooling-system.html) · [Screenshot](screenshots/04-cooling-system.jpg)
 
-![Service education preview](screenshots/04-cooling-system.png)
+![Service education preview](screenshots/04-cooling-system.jpg)
 
 Symptom explanations, repair context, appointment paths, and service-area structured data.
 
 ### Local discovery page
 
-[Open HTML](local-landing-pages/volkswagen-dealer-city-page.html) · [Screenshot](screenshots/05-volkswagen-dealer-city-page.png)
+[Open HTML](local-landing-pages/volkswagen-dealer-city-page.html) · [Screenshot](screenshots/05-volkswagen-dealer-city-page.jpg)
 
-![Local discovery page preview](screenshots/05-volkswagen-dealer-city-page.png)
+![Local discovery page preview](screenshots/05-volkswagen-dealer-city-page.jpg)
 
 A fictional city landing page with business details, shopping paths, and local intent copy.
 
 ### Certified vehicle shopping
 
-[Open HTML](used-and-certified/certified-pre-owned-cdjr.html) · [Screenshot](screenshots/06-certified-pre-owned-cdjr.png)
+[Open HTML](used-and-certified/certified-pre-owned-cdjr.html) · [Screenshot](screenshots/06-certified-pre-owned-cdjr.jpg)
 
-![Certified vehicle shopping preview](screenshots/06-certified-pre-owned-cdjr.png)
+![Certified vehicle shopping preview](screenshots/06-certified-pre-owned-cdjr.jpg)
 
 A certification explainer that connects buyer questions to model and inventory sections.
 
 ### Spanish-language buyer FAQ
 
-[Open HTML](blog-and-guides/preguntas-frecuentes-precios-transparentes.html) · [Screenshot](screenshots/07-preguntas-frecuentes-precios-transparentes.png)
+[Open HTML](blog-and-guides/preguntas-frecuentes-precios-transparentes.html) · [Screenshot](screenshots/07-preguntas-frecuentes-precios-transparentes.jpg)
 
-![Spanish-language buyer FAQ preview](screenshots/07-preguntas-frecuentes-precios-transparentes.png)
+![Spanish-language buyer FAQ preview](screenshots/07-preguntas-frecuentes-precios-transparentes.jpg)
 
 A Spanish editorial page with pricing questions, disclosure explanations, and FAQ markup.
 
 ### Multi-model specials
 
-[Open HTML](specials-and-commercial/new-ford-specials.html) · [Screenshot](screenshots/08-new-ford-specials.png)
+[Open HTML](specials-and-commercial/new-ford-specials.html) · [Screenshot](screenshots/08-new-ford-specials.jpg)
 
-![Multi-model specials preview](screenshots/08-new-ford-specials.png)
+![Multi-model specials preview](screenshots/08-new-ford-specials.jpg)
 
 A reusable specials layout with an offer catalog and multiple model entry points.
 
